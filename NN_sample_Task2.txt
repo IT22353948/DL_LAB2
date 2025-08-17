@@ -1,0 +1,22 @@
+1. What happens when the number of hidden nodes increase?
+
+When the number of hidden nodes increases, the neural network becomes better at learning more complex patterns in the data. At the beginning, when there are only 1 or 2 nodes, the model isn't strong enough to separate the data properly, so the accuracy is low.
+
+But after increasing the number of hidden nodes to around 3 to 5, the model starts to perform much better because it can understand the shape of the data more clearly. After that point, even if we keep adding more nodes, the accuracy doesn't improve much the model has already learned the pattern well enough.
+
+2. Can you explain the pattern of the accuracy when the hidden nodes increase?
+
+| Hidden Units | Accuracy (%)  |
+| ------------ | ------------- |
+| 1            | 67.5          |
+| 2            | 67.25         |
+| 3            | 90.75         |
+| 4            | 91.5          |
+| 5–10         | 91.25         |
+| 20–100       | ~90.25–90.75  |
+
+Explanation
+1–2 hidden units: Accuracy is low: the model is too simple (underfitting).
+3–5 hidden units: Rapid improvement in accuracy: the model learns the decision boundary well.
+Beyond 5 units: Accuracy stabilizes 90–91%: adding more hidden units brings diminishing returns.
+Larger sizes (50–100) do not significantly help and may even introduce overfitting if regularization is not applied.

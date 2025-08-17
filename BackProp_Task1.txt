@@ -1,0 +1,18 @@
+Epochs: this is decide how many training steps we will run (in other word how many time the model will go through the data set to learn)
+
+In this experiment, I observed the effect of increasing the number of training iterations (epochs) on the prediction accuracy of a simple neural network using a learning rate of 0.5. As the number of iterations increased, the model's output values moved closer to the desired output [[0.01, 0.99]], and the error decreased steadily.
+
+| Iterations | Output (A2)        | Error          |
+| ---------- | -------------------| ---------------|
+| 100        | [[0.1780, 0.8771]] | 0.02049        |
+| 200        | [[0.1112, 0.9080]] | 0.00848        |
+| 300        | [[0.0866, 0.9236]] | 0.00514        |
+| 500        | [[0.0646, 0.9400]] | 0.00274        |
+| 1000       | [[0.0447, 0.9569]] | 0.00115        |
+| 2000       | [[0.0447, 0.9569]] | 0.00115 (same) |
+| 3000       | [[0.0264, 0.9739]] | 0.00026        |
+| 5000       | [[0.0212, 0.9790]] | 0.00012        |
+| 10000      | [[0.0162, 0.9839]] | 0.0000379      |
+| 100000     | [[0.0101, 0.9899]] | 0.0000000103   |
+
+Increasing the number of iterations helped the network learn better and reduce error, especially in the early stages. However, after 1000 iterations, the model started to converge, and further training brought only minor improvements
